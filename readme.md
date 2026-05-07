@@ -1,4 +1,4 @@
-```markdown
+
 # 🏰 CASTELO — Relatório README
 
 ## Descrição Geral
