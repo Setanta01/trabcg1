@@ -4,6 +4,7 @@
 ## Descrição Geral
 
 **Castelo** é um jogo de defesa de torre (*tower defense*) desenvolvido em Python com Pygame, no qual o jogador controla um arqueiro posicionado em um castelo e deve defender sua fortaleza contra ondas crescentes de inimigos (guerreiros, elite, dragões e trabucos).
+Este README é um relatório do programa focado nos requisitos do trabalho e como eles forem atendidos, para o relatório focado no código tem o docs.md
 
 ---
 
